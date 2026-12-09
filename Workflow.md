@@ -61,11 +61,11 @@ module load anaconda3
   ```
   - If you do not have any Conda environments created, you will likely see:
     - `base                  *  /opt/packages/anaconda3-2024.10-1'
-  → Continue to Step 3.
+  → Continue with installing.
   - If you do have an existing environment, you will see:
     - `qiime2     /jet/home/your-username/.conda/envs/qiime2
     - `base                  *  /opt/packages/anaconda3-2024.10-1`
-   → Skip to Step 5. 
+   → Skip to Step 1. 
 3. Create a QIIME 2 environment: The installation may take several minutes. Wait until your terminal prompt reappears.
 
 ```bash
